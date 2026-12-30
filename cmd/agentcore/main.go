@@ -15,11 +15,11 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/Autumn-27/norma/agentcore"
-	"github.com/Autumn-27/norma/harness"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/MatthewHobbs/norma/agentcore"
+	"github.com/MatthewHobbs/norma/harness"
+	"github.com/MatthewHobbs/norma/llm"
+	"github.com/MatthewHobbs/norma/permission"
+	"github.com/MatthewHobbs/norma/tool"
 )
 
 // The SDK injects no system prompt, so this host supplies one. Swap it (or use

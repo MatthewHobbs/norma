@@ -7,8 +7,8 @@ import (
 	"testing"
 	"unicode/utf8"
 
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/noa"
+	"github.com/MatthewHobbs/norma/llm"
+	"github.com/MatthewHobbs/norma/noa"
 )
 
 func opaqueHistory() []llm.Message {

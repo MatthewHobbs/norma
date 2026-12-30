@@ -5,7 +5,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/Autumn-27/norma/llm"
+	"github.com/MatthewHobbs/norma/llm"
 )
 
 // Summary generation constants (== claude-code).
